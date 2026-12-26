@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CapyMusic" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/capy_bg</item>
+        <item name="android:statusBarColor">@color/capy_bg</item>
+        <item name="android:navigationBarColor">@color/capy_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorPrimary">@color/capy_accent</item>
+    </style>
+</resources>

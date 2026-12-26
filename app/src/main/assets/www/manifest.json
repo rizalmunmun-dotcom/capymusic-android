@@ -1,0 +1,33 @@
+{
+  "name": "CapyMusic",
+  "short_name": "CapyMusic",
+  "description": "Streaming tangga lagu trending dan pencarian musik dalam mode audio saja, lirik tersinkron, dan CapyJam berdua.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#120d0a",
+  "theme_color": "#120d0a",
+  "lang": "id",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
